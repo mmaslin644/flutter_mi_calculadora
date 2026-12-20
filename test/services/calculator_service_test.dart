@@ -90,4 +90,26 @@ void main() {
       );
     });
   });
+  group('format', () {
+    test('el entero no tiene decimales', () {
+      expect(service.format(5.0), '5');
+    });
+
+    test('deja un solo decimal ', () {
+      expect(service.format(5.1), '5.1');
+    });
+
+    test('0.1 + 0.2 = 0.3', () {
+     expect(service.format(0.1 + 0.2), '0.3');
+    });
+
+    test('1/3 se recorta a 8 decimales', () {
+      expect(service.format(1 / 3), '0.33333333');
+      
+    });
+  
+  test('un número negativo se quedará con el signo' , () {
+      expect(service.format(-5.0), '-5');
+    });
+  });
 }

@@ -55,4 +55,14 @@ class CalculatorService {
         return math.sqrt(operand1);
     }
   }
+
+  String format(double value) {
+    if (value == value.roundToDouble() &&value.abs() < 1e15) {
+      return value.toInt().toString();
+    }
+    var texto=value.toStringAsFixed(8);
+    texto=texto.replaceFirst(RegExp(r'0+$'), '');
+    texto=texto.replaceFirst(RegExp(r'\.$'), '');
+    return texto;
+  }
 }
