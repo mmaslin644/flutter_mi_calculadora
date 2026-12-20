@@ -8,7 +8,7 @@ enum Operation {
   //Operacion de multiplicacion
   multiplication('*'),
   //Operacion de division
-  division('/'),
+  division('÷'),
   //Operacion de potencia
   power('^'),
   //Operacion de raiz cuadrada

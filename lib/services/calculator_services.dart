@@ -36,8 +36,8 @@ class CalculatorService {
           return operand1 / operand2!;
           case Operation.power:
           final resultado=math.pow(operand1, operand2!).toDouble();
-          if (resultado.isInfinite) {
-            throw const CalculatorException('El resultado es demasiado grande');
+          if (!resultado.isInfinite) {
+            throw const CalculatorException('El resultado no es válido o es demasiado grande');
           }
           return resultado;
 
