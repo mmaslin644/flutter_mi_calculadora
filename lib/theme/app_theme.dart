@@ -20,5 +20,17 @@ class AppColors{
   static const glow = Color(0x99FFE9B0); // halo exterior
 
 }
+//Tema de la calculadora:define el color de fondo y el color de la barra superior
+class AppTheme {
+  const AppTheme._();
 
+  static ThemeData get theme => ThemeData(
+        useMaterial3: true,
+        scaffoldBackgroundColor: AppColors.ultramarineBlue,
+        appBarTheme: const AppBarTheme(
+          backgroundColor: AppColors.ultramarineBlue,
+          foregroundColor: AppColors.white,
+        ),
+      );
 
+}
